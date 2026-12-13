@@ -1,14 +1,33 @@
-# Sovereign AI Control Plane
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Sovereign AI Control Plane" />
+</p>
+
+<div align="center">
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![Docker Compose](https://img.shields.io/badge/docker-compose-v2-blue.svg)](https://docs.docker.com/compose/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=FastAPI&logoColor=white)](https://fastapi.tiangolo.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+**[Demo Video](#-demo-walkthrough)** · **[Architecture](#architecture-overview)** · **[Capabilities](#core-capabilities)** · **[Quick Start](#quick-start)**
+
+</div>
 
 Sovereign AI Control Plane is an enterprise-grade, self-hosted, air-gapped API gateway, semantic router, and orchestration hub for local LLM ecosystems. Designed for strictly regulated organizations requiring 100% data sovereignty, it unifies distributed, consumer-grade GPU workers into an encrypted mesh, enforces granular multi-tenant quotas, executes sub-5ms intent routing, and provides grounded document retrieval through isolated vector pipelines.
 
 The public repository contains the core orchestration gateway, semantic classification engine, Weaviate RAG integration, LiteLLM proxy configuration, database migrations, and production deployment manifests. It contains no collected organizational data, active API keys, or embedded model weights.
+
+---
+
+## ▶ Demo Walkthrough
+
+<div align="center">
+
+[![Watch Sovereign AI Control Plane Demo](./assets/dashboard.png)](https://github.com/mahdijafariii/sovereign-control-plane/raw/main/assets/demo.mp4)
+
+**[▶ Watch Full Walkthrough Video (`demo.mp4`)](./assets/demo.mp4)** · **[Platform Overview](#architecture-overview)**
+
+</div>
 
 ![Platform Overview](./assets/platform.png)
 

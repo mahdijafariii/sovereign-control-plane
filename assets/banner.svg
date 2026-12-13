@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Sovereign AI Control Plane">
+  <defs>
+    <linearGradient id="sBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="sAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    </style>
+  </defs>
+  <rect width="900" height="200" rx="14" fill="url(#sBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="4" rx="2" fill="url(#sAccent)"/>
+
+  <text x="40" y="48" class="mono" font-size="12" fill="#38bdf8">ZERO-TRUST · AIR-GAPPED · DISTRIBUTED LLM INFRASTRUCTURE</text>
+  <text x="40" y="96" class="sans" font-size="40" font-weight="800" fill="#f8fafc">Sovereign AI Control Plane</text>
+  <text x="40" y="130" class="sans" font-size="16" fill="#94a3b8">Enterprise AI Gateway, Sub-5ms Semantic Router &amp; Sharded Vector RAG</text>
+
+  <g transform="translate(40, 150)" class="mono" font-size="11.5">
+    <rect x="0" y="0" width="132" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="0.9"/>
+    <text x="66" y="17" text-anchor="middle" fill="#e0f2fe">&lt;5ms Routing</text>
+
+    <rect x="146" y="0" width="144" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="0.9"/>
+    <text x="218" y="17" text-anchor="middle" fill="#e0e7ff">Multi-Tenant RBAC</text>
+
+    <rect x="304" y="0" width="136" height="26" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="0.9"/>
+    <text x="372" y="17" text-anchor="middle" fill="#d1fae5">Weaviate RAG</text>
+
+    <rect x="454" y="0" width="144" height="26" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="0.9"/>
+    <text x="526" y="17" text-anchor="middle" fill="#fef3c7">WireGuard Mesh</text>
+  </g>
+</svg>
