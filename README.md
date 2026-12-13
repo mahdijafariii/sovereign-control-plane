@@ -23,9 +23,9 @@ The public repository contains the core orchestration gateway, semantic classifi
 
 <div align="center">
 
-[![Watch Sovereign AI Control Plane Demo](./assets/dashboard.png)](https://github.com/mahdijafariii/sovereign-control-plane/raw/main/assets/demo.mp4)
+[![Watch Sovereign AI Control Plane Showcase](./assets/dashboard.png)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/showcase.mp4)
 
-**[▶ Watch Full Walkthrough Video (`demo.mp4`)](./assets/demo.mp4)** · **[Platform Overview](#architecture-overview)**
+**[▶ Watch Platform Showcase (`showcase.mp4` — 1.3 MB)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/showcase.mp4)** · **[Full Demo (`demo.mp4`)](./assets/demo.mp4)** · **[Platform Overview](#architecture-overview)**
 
 </div>
 
