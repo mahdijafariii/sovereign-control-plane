@@ -9,7 +9,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688.svg?style=flat&logo=FastAPI&logoColor=white)](https://fastapi.tiangolo.com/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**[Demo Video](#-demo-walkthrough)** · **[Architecture](#architecture-overview)** · **[Capabilities](#core-capabilities)** · **[Quick Start](#quick-start)**
+**[Live Showcase](#-live-platform-showcase)** · **[Architecture](#architecture-overview)** · **[Capabilities](#core-capabilities)** · **[Quick Start](#quick-start)**
 
 </div>
 
@@ -19,13 +19,13 @@ The public repository contains the core orchestration gateway, semantic classifi
 
 ---
 
-## ▶ Demo Walkthrough
+## ▶ Live Platform Showcase
 
 <div align="center">
 
-[![Watch Sovereign AI Control Plane Showcase](./assets/dashboard.png)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/showcase.mp4)
+<img src="./assets/showcase.webp" width="100%" alt="Sovereign AI Control Plane Live Platform Showcase" />
 
-**[▶ Watch Platform Showcase (`showcase.mp4` — 1.3 MB)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/showcase.mp4)** · **[Full Demo (`demo.mp4`)](./assets/demo.mp4)** · **[Platform Overview](#architecture-overview)**
+**[▶ Watch HD Video (`showcase.mp4`)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/showcase.mp4)** · **[Full Demo (`demo.mp4`)](https://github.com/mahdijafariii/sovereign-control-plane/blob/main/assets/demo.mp4)** · **[Platform Overview](#architecture-overview)**
 
 </div>
 
